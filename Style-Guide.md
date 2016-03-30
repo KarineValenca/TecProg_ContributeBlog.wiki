@@ -57,22 +57,167 @@ Alert Comments are comments related to notifications that you want to inform the
 The indentation should be done with four blank spaces or equivalent tab.
 
 ###3.2 Spacing
+The braces that start the body of a class, method or control structure must be in the same line of the parameters, separated from this one by a unique blank space.
+``` java
+public class InsertProduct extends HttpServlet {
+
+public void setProductName(String productName) {
+```
+
+A blank space must be inserted after each comma in a list of parameters or at initialising a array elements.
+
+``` java
+public Product(String productName, double productPrice, Provider productProvider) {
+```
+
+All binary operators are separated from the operands by a blank space, according the example below:
+``` java
+a += c + d;
+a = (a + b) / (d * c);
+```
+
+A cast must followed by a blank space:
+``` java
+aObject = (Type) object.getAttribute();
+```
 
 ###3.3 Brank Lines
+A brank line must be used in the following cases:
+
+* Between header comments blocks and package clause.
+* Between packagem clause and imports.
+* Between method declarations.
+* Between local variables of a methods and the first sentence.
+* Between logic blocks inside the method body.
 
 ###3.4 Length and Line Break
+As general rule, a code line may not has more than 80 characters. Below, we have some guidelines for line breaking:
 
+* Insert a line break after commas;
+* Use a line break before operators;
+* The new line is a lined with the beginning of the expression at the same level of the previous line. Example:
+``` java
+// example a line break
+System.out.println(((x * 42) + (z - 343) + (x % z) 
+                   + numberOfParsecs));
+```
 
-##5. Instruction Import
+##4. Nomenclature
+###4.1 Files
+* The file must have the same name that of the public class that contains it;
+* Files that hava more than 2000 characters must be avoided
+* The java language imposes the following code organization
+    * Package statement
+    * Import statement
+    * Class statement
 
-##6. Commands
-###6.1 Control Structures: IF Statements
+Example:
+``` java
+package model;
 
-###6.2 Control Structures: While Statements
+import java.sql.Date;
+import java.util.ArrayList;
+import java.util.List;
 
-###6.3 Control Structures: Do-While Statements
+public class Blog {
+…
+}
+```
+* The sequency of statements in the files recommended is:
+    * Class comments
+    * Package statement
+    * Import statement
+    * Class statement
+    * Static variables
+    * Instance variables
+    * Constructors
+    * Methods
 
-###6.4 Control Structures: For Statements
+Example:
+``` java
+package model;
 
-###6.5 Control Structures: Switch Statements
+import java.sql.Date;
+import java.util.ArrayList;
+import java.util.List;
 
+public class Blog {
+	
+    private int idBlog;
+    private String titulo;
+    private String categoria;
+	
+    public Blog() {
+    }
+
+    public int getIdBlog() {
+	return idBlog;
+    }
+```
+
+###4.2 Packages
+* The packages must be the first valid statement
+* The packages names are in lowercase and can not have special characters.
+* The package name must be in english.
+
+Example:
+``` java
+src.controller
+```
+
+###4.3 Classes
+The class statement must be performed as below:
+* Start the name with upercase
+* The classes must be named as nouns
+* The class name is always in singular
+* The class name is in english
+* When the class name is composed, the separation between the words is made by upercase
+* The braces "{" are in the same line that the class statement
+
+###4.4 Variables (attributes)
+* The variables names must:
+    * Be in english
+    * Be short, but significant
+    * Be written in lowercase, but when the word is composed the separation between the words is made by upercase
+* The variables names with just one character must be avoided, except for temporary variables considered "disposable". Common names for temporary variables are i, j, k, m and n for integers and c, d and e for characters.
+* Only one variable declaration by line.
+``` java
+int size; 
+String name;
+```
+
+###4.5 Constraints
+* To define a constraint, this one must be labeled as static and final
+* The constraints are written all in UPERCASE
+* The constraints must be written in english
+* When composed by two or more words the separation is made by a underscore (_)
+
+Example:
+``` java
+TAX, AVERAGE_VALUE
+```
+
+###4.6 Methods
+* Constructors methods must be listed before static methods and instances
+* At method signature must not be spaces between the method name and the opening parentheses "("
+* The opening brace "{" must appear at the same line of method declaration with a blank space after ")"
+* The methods are grouped by funcionallity and not by the way of access or its condition (static or instance)
+* Acess methods to attributes begin with get or set and finalize with the variable name, the first letter of variable is upercase
+
+Example:
+``` java
+public String getName() {
+    return name;
+}
+
+public void setName(String name) {
+    this.name = name;
+}
+```
+
+* The method name must be in infinitive, representing method funcionality
+* Methods that returns booleans values begin with a verb in present
+* In method name doesn't use especial characters
+* The names can not be shorten
+
+Furthermore, all methods must contain a documentation hearder to provide enough information for understanding and correct use. The method function and why it do that is documented. After that, all parameters necessary are listed, their return and possible exceptions.
