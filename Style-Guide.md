@@ -61,3 +61,18 @@ The indentation should be done with four blank spaces or equivalent tab.
 ###3.3 Brank Lines
 
 ###3.4 Length and Line Break
+
+
+##5. Instruction Import
+
+##6. Commands
+###6.1 Control Structures: IF Statements
+
+###6.2 Control Structures: While Statements
+
+###6.3 Control Structures: Do-While Statements
+
+###6.4 Control Structures: For Statements
+
+###6.5 Control Structures: Switch Statements
+
