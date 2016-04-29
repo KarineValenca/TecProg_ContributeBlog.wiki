@@ -60,7 +60,9 @@ Example:
 ``` java
 /** 
 * Method name: 
-* Purpose of class: 
+* Purpose of method:   
+* @param:
+* @return:
 **/ 
 ```
 
