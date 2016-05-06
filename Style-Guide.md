@@ -69,7 +69,6 @@ Example:
  * to the application.
  * @param response: used to represent the HTTP response that the application
  * sends to a browser. 
- * @return there is no return.
  */
 ```
 
