@@ -9,19 +9,19 @@ All files of code must init with a comment equals the comment below:
 
 ``` java
 /** 
-* File name:
-* Purpose of file:   
-* Copyright: 
-**/ 
+ * File name:
+ * Purpose of file:   
+ * Copyright: 
+ */ 
 ```
 
 Example:
 ``` java
 /** 
-* File name: ServletDenounce.java
-* Purpose of file: this file contains the ServletDenounce class and its methods.   
-* Copyright: Copyright: This software follows GPL license.
-**/
+ * File name: ServletDenounce.java
+ * Purpose of file: this file contains the ServletDenounce class and its methods.   
+ * Copyright: Copyright: This software follows GPL license.
+ */
 ```
 
 ####2.1.2 Class
@@ -30,19 +30,19 @@ All class of code must init with a comment equals the comment below:
 
 ``` java
 /** 
-* Class name:
-* Purpose of class:   
-**/ 
+ * Class name:
+ * Purpose of class:   
+ */ 
 ```
 
 Example:
 ``` java
 /**
-* Class name: ServletDenounce
-* Purpose of class: This class keeps denounces. It has some specific tasks such
-* as denounce a publication, denounce a blog and delete a denounce of 
-* publication or blog.
-**/ 
+ * Class name: ServletDenounce
+ * Purpose of class: This class keeps denounces. It has some specific tasks such
+ * as denounce a publication, denounce a blog and delete a denounce of 
+ * publication or blog.
+ */ 
 ```
 
 ####2.1.3 Method
@@ -51,26 +51,26 @@ All mehtods of code must init with a comment equals the comment below:
 
 ``` java
 /** 
-* Method name:
-* Purpose of method:   
-* @param:
-* @return:
-**/ 
+ * Method name:
+ * Purpose of method:   
+ * @param:
+ * @return:
+ */ 
 ```
 
 Example:
 ``` java
 /** 
-* Method name: doGet
-* Purpose of method: this method is used to intercept HTTP GET requests. 
-* The HTTP GET requests are used when you get the same result everytime 
-* you execute the request.  
-* @param request: used to represent the HTTP request that a browser sends
-* to the application.
-* @param response: used to represent the HTTP response that the application
-* sends to a browser. 
-* @return there is no return.
-**/
+ * Method name: doGet
+ * Purpose of method: this method is used to intercept HTTP GET requests. 
+ * The HTTP GET requests are used when you get the same result everytime 
+ * you execute the request.  
+ * @param request: used to represent the HTTP request that a browser sends
+ * to the application.
+ * @param response: used to represent the HTTP response that the application
+ * sends to a browser. 
+ * @return there is no return.
+ */
 ```
 
 ###2.2 Short Comments
